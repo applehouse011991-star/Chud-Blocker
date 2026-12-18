@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "patterns": [
+    "\\bexample[\\s\\-_]*slur\\b",
+    "\\bw[o0]rd[1l!]\\b"
+  ],
+  "blockedUsers": [
+    "example_troll_handle"
+  ]
+}
